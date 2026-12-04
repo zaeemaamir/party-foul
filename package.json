@@ -1,0 +1,16 @@
+{
+  "name": "party-foul",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Party Foul: a drinking party game for a TV and up to 16 phones",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "8.23.1"
+  }
+}
