@@ -3307,6 +3307,156 @@ const AWARDS = {
   sus: ['Smooth Criminal', 'Got away as the imposter']
 };
 
+/* ---------- Unhinged expansion: actions, forfeits and cursed rules ---------- */
+VIBES[2].d = '18+ only. Raunchy dares, filthy questions, zero dignity.';
+Object.assign(CARD_LABEL, { strip: 'Strip or sip', act: 'Act it out', hot: 'Hot seat' });
+CARDS.push(
+  [2, 'strip', 'Everyone take off one item of clothing or drink 3. Socks count, barely.'],
+  [2, 'strip', '{a}, lose one item of clothing or finish half your drink. The group picks which item.'],
+  [2, 'strip', 'Anyone not wearing matching underwear, drink 2. Anyone who checked, drink 2 more.'],
+  [2, 'strip', '{a} and {b}: swap one item of clothing for the rest of the round, or both drink 3.'],
+  [2, 'act', '{a}, give the floor a 15-second lap dance. Commit or drink 3.'],
+  [2, 'act', '{a}, demonstrate your signature move on a pillow. Everyone rates it out of 10. Under 6, drink.'],
+  [2, 'act', '{a}, fake the most dramatic orgasm you can. The group votes if it was believable. If not, drink 3.'],
+  [2, 'act', '{a}, do your sexiest walk across the room and back. Anyone who laughs drinks 1.'],
+  [2, 'act', '{a}, seduce the nearest piece of furniture for 20 seconds. Full commitment.'],
+  [2, 'act', '{a}, read the last thing you typed into your phone in your bedroom voice, or drink 4.'],
+  [2, 'act', '{a}, act out your last hookup using only sound effects. Everyone guesses how it went.'],
+  [2, 'act', '{a}, do a slow, sensual ad for whatever drink you’re holding.'],
+  [2, 'act', '{a}, show everyone how you’d take your shirt off in a romance movie. You don’t actually have to. Unless you want to.'],
+  [2, 'act', '{a} and {b}: perform a 20-second steamy soap opera scene. Everyone else narrates.'],
+  [2, 'dare', '{a}, if {b} is down: body shot off {b}’s wrist or neck, their choice. If either passes, both drink 3.'],
+  [2, 'dare', '{a}, if {b} says yes: 10-second slow dance, no talking, full eye contact. Pass and you both drink 3.'],
+  [2, 'dare', '{a}, if {b} is into it: kiss them anywhere they point to. Otherwise you both drink 3.'],
+  [2, 'dare', '{a}, if {b} agrees: whisper the dirtiest thing you can think of in their ear. {b} rates it out loud.'],
+  [2, 'dare', '{a}, if {b} agrees: sit on their lap until the next round. Refuse and drink 3.'],
+  [2, 'dare', '{a}, give {b} a 20-second shoulder massage if they want one. They review it like a spa.'],
+  [2, 'dare', '{a}, text the last person you hooked up with just “thinking about it”. Or drink 4.'],
+  [2, 'dare', '{a}, let the group read your last three texts with whoever you flirt with most. Or drink 4.'],
+  [2, 'dare', '{a}, open your most recent dating app chat and read it in a sports commentator voice. Or drink 3.'],
+  [2, 'dare', '{a}, put on the most scandalous song you own and dance to the chorus. Or drink 3.'],
+  [2, 'dare', '{a}, demonstrate your kiss technique on the back of your own hand. Narrate it.'],
+  [2, 'hot', '{a} is in the hot seat. Everyone asks one dirty question. Answer each one or drink 2 per skip.'],
+  [2, 'hot', '{a}, rank everyone in this room by how good you think they are in bed. Or finish your drink.'],
+  [2, 'hot', '{a}, describe your wildest night in exactly five words.'],
+  [2, 'hot', '{a}, which two people here would have the most chaotic hookup? Both of them drink.'],
+  [2, 'hot', '{a}, what’s the kinkiest thing you’ve actually done? Answer or drink 4.'],
+  [2, 'hot', '{a}, who here would you take to a deserted island for “reasons”? They drink with you.'],
+  [2, 'hot', '{a}: kiss, marry, block. Pick three people in this room. No take-backs.'],
+  [2, 'all', 'Everyone who has done it in the last 48 hours, drink 2. You know who you are.'],
+  [2, 'all', 'Everyone who has ever sent a thirst trap to an ex, drink 3.'],
+  [2, 'all', 'Everyone who has a sex playlist, drink 2. Read out one song.'],
+  [2, 'all', 'Everyone who’s been caught mid-act, drink 3 and tell the story.'],
+  [2, 'all', 'Last person to put a hand on their own butt drinks 3. Go!'],
+  [2, 'all', 'Everyone point at whoever has the most chaotic sex life. Most fingers drinks 3.'],
+  [2, 'all', 'Moan round! Go around the room, each person moans. Worst moan, as voted, drinks 3.'],
+  [2, 'duel', '{a} vs {b}: dirty talk battle using only grocery items. The group picks the loser, who drinks 3.'],
+  [2, 'duel', '{a} vs {b}: twerk-off for 15 seconds. The room decides. Loser drinks 3.'],
+  [2, 'duel', '{a} vs {b}: who can say the most innuendos in 20 seconds. Loser drinks 2.'],
+  [2, 'duel', '{a} vs {b}: best pickup line for a vending machine. Loser drinks 2.'],
+  [2, 'rule', 'Every time someone says “drink”, the person to their left has to moan.', 3],
+  [2, 'rule', 'No saying “yes”. Say “oh yeah” instead. Slip up, drink 1.', 3],
+  [2, 'rule', 'Anyone who stands up has to do a body roll first. Forget, drink 2.', 3],
+  [2, 'rule', '{a} is the Sex Ed teacher. Any time they raise a hand, everyone shouts a body part. Last one drinks.', 3],
+  [2, 'rule', 'Every sentence has to end with “in bed”. Forget it, drink 1.', 3],
+  [2, 'virus', '{a} can only talk like a late-night phone line operator.', 2],
+  [2, 'virus', '{a} is now {b}’s personal hype man and has to compliment their body after every round.', 3],
+  [2, 'virus', '{a} has to narrate everything that happens like a nature documentary about mating season.', 2],
+  [2, 'virus', '{a} and {b} are married now. Every time one drinks, the other has to kiss their own hand and say “my love”.', 3],
+  [2, 'virus', '{a} has to moan every time they get a point. Every time.', 3],
+  [2, 'give', '{a}, hand out 5 sips to whoever you’d most like to see shirtless.'],
+  [2, 'give', '{a}, hand out 4 sips to the person you think is the freakiest. Explain yourself.']
+);
+PUNCH.push(
+  [2, 'The worst thing to say right after sex'],
+  [2, 'Your safe word, but it’s also a Costco item'],
+  [2, 'A sex position named after a Canadian city'],
+  [2, 'The worst thing your Uber driver could overhear'],
+  [2, 'What your bed would say about you in a deposition'],
+  [2, 'The title of your sex tape'],
+  [2, 'A rejected flavour of lube'],
+  [2, 'What you’d moan if you could only moan brand names'],
+  [2, 'Pillow talk from a pirate'],
+  [2, 'The worst thing to find in a hotel room nightstand'],
+  [2, 'Your OnlyFans bio if you only posted feet of furniture'],
+  [2, 'A kink that would get you kicked out of IKEA'],
+  [2, 'What really happens at a swingers’ potluck'],
+  [2, 'A dirty fortune cookie message'],
+  [2, 'The worst thing to say during a body shot']
+);
+MLT.push(
+  [2, 'have a hookup story involving a costume'],
+  [2, 'get caught doing it in a public bathroom'],
+  [2, 'have a secret burner account for nudes'],
+  [2, 'sleep with someone just because of their accent'],
+  [2, 'hook up with an ex at their wedding'],
+  [2, 'own more toys than socks'],
+  [2, 'have done it on a plane'],
+  [2, 'moan their own name'],
+  [2, 'end up on a sex podcast as a cautionary tale'],
+  [2, 'get a body part named after them in someone’s contacts'],
+  [2, 'say “it’s not what it looks like” and be lying'],
+  [2, 'have a threesome and make it weird'],
+  [2, 'hook up with someone in this room tonight']
+);
+NHIE.push(
+  [2, 'done a body shot'],
+  [2, 'had sex in a car'],
+  [2, 'had sex with the lights on and regretted it'],
+  [2, 'used food in the bedroom'],
+  [2, 'been handcuffed, for fun'],
+  [2, 'sent a nude to the wrong person'],
+  [2, 'hooked up with someone twice my age or half my age plus seven'],
+  [2, 'had sex on a beach'],
+  [2, 'joined the mile-high club'],
+  [2, 'had sex while someone else was in the room'],
+  [2, 'role-played'],
+  [2, 'hooked up with a friend’s ex'],
+  [2, 'faked being asleep to avoid sex'],
+  [2, 'watched porn with someone else']
+);
+SPLIT.push(
+  [2, 'only have sex in a car forever', 'only have sex in a tent forever'],
+  [2, 'have every hookup narrated by David Attenborough', 'have every hookup scored by the Jaws theme'],
+  [2, 'moan like a dolphin', 'moan like a dial-up modem'],
+  [2, 'have your sex playlist shown at your wedding', 'have your browser history read at your wedding'],
+  [2, 'sleep with someone great who’s a terrible kisser', 'sleep with a terrible lover who’s a great kisser'],
+  [2, 'only be able to do it on Mondays', 'only be able to do it in IKEA'],
+  [2, 'get walked in on by your grandma', 'get walked in on by your boss'],
+  [2, 'have a partner who talks like a GPS in bed', 'have a partner who talks like a sports announcer in bed'],
+  [2, 'be amazing in bed but terrible at kissing', 'be an amazing kisser but terrible in bed'],
+  [2, 'have one perfect night with your celebrity crush', 'have a lifetime of decent nights with anyone you want']
+);
+DOODLE.push(
+  [2, 'Your ideal one-night stand, as a sea creature'],
+  [2, 'A new sex position. Name it.'],
+  [2, 'What the person to your right looks like when they flirt'],
+  [2, 'The most cursed adult toy you can invent'],
+  [2, 'Your body count, but as a crowd at a concert'],
+  [2, 'A sexy vegetable. Make it sexy.'],
+  [2, 'Your kink, as a road sign']
+);
+BOMB.push(
+  [2, 'Things that are phallic'], [2, 'Things you say during sex'], [2, 'Places you shouldn’t have sex'],
+  [2, 'Innuendos'], [2, 'Words for a hookup'], [2, 'Kinks'], [2, 'Things that vibrate'], [2, 'Sex positions']
+);
+IMP.push(
+  [2, 'Toy box', ['Fuzzy handcuffs', 'Feather', 'Blindfold', 'Vibrator', 'Edible underwear', 'Riding crop', 'Massage candle', 'Dice']],
+  [2, 'Bad places to hook up', ['Church', 'IKEA', 'Uber', 'Office', 'Parents’ bed', 'Hot tub', 'Plane bathroom', 'Movie theatre']]
+);
+PRIZES.push(
+  [2, 'Body shot', 'Take a body shot off any willing player. They can say no, and then they drink 3.'],
+  [2, 'Lap of honour', 'Pick anyone. They give you a dramatic 10-second lap dance, or they drink 4.'],
+  [2, 'Read their texts', 'Pick anyone. They read their last flirty text out loud, or drink 4.']
+);
+PUNISH.push(
+  [2, 'Strip one', 'Take off one item of clothing of the winner’s choice. Socks are fine, it’s the thought.'],
+  [2, 'Moan on demand', 'For the next 15 minutes, moan every time anyone says your name.'],
+  [2, 'Lap dance a chair', 'Give a chair a full 30-second lap dance while the group cheers.'],
+  [2, 'Thirst trap', 'Pose for a thirst trap photo the group directs. It doesn’t get posted.'],
+  [2, 'Dirty voicemail', 'Leave a sultry voicemail on your own phone reading the group’s script. Play it back.']
+);
+
 /* ===== avatars ===== */
 /* ---------- 16 drink characters, one per player slot ---------- */
 const INK = '#161014';
@@ -3654,7 +3804,7 @@ class Host {
     CARDS.forEach((c, i) => { if (c[0] <= S.set.vibe && !(S.used.card || []).includes(i) && (ids.length > 1 || !c[2].includes('{b}'))) cands.push(i); });
     if (!cands.length) { S.used.card = []; return this.startRound(); }
     const hot = cands.filter(i => CARDS[i][0] === S.set.vibe);
-    const i = (hot.length && Math.random() < 0.5) ? pick(hot) : pick(cands);
+    const i = (hot.length && Math.random() < (S.set.vibe === 2 ? 0.8 : 0.5)) ? pick(hot) : pick(cands);
     (S.used.card || (S.used.card = [])).push(i);
     const [, type, , rounds] = CARDS[i];
     const d = { c: i, a: ids[0], b: ids[1] || ids[0] };
@@ -3681,7 +3831,7 @@ class Host {
   }
   wheelList(bank) {
     const v = this.S.set.vibe;
-    const spicy = shuffle(bank.map((e, i) => [e, i]).filter(([e]) => e[0] > 0 && e[0] <= v)).slice(0, v ? 3 : 0).map(x => x[1]);
+    const spicy = shuffle(bank.map((e, i) => [e, i]).filter(([e]) => e[0] > 0 && e[0] <= v)).slice(0, v === 2 ? 4 : v ? 3 : 0).map(x => x[1]);
     const base = shuffle(bank.map((e, i) => [e, i]).filter(([e]) => e[0] === 0)).map(x => x[1]);
     return shuffle(spicy.concat(base).slice(0, 8));
   }
@@ -3735,7 +3885,7 @@ class Host {
     let c = []; bank.forEach((e, i) => { if (e[0] <= S.set.vibe && !used.includes(i)) c.push(i); });
     if (!c.length) { S.used[name] = []; return this.pickIdx(bank, name); }
     const hot = c.filter(i => bank[i][0] === S.set.vibe);
-    const i = (hot.length && Math.random() < (S.set.vibe ? 0.6 : 1)) ? pick(hot) : pick(c);
+    const i = (hot.length && Math.random() < (S.set.vibe === 2 ? 0.75 : S.set.vibe ? 0.6 : 1)) ? pick(hot) : pick(c);
     S.used[name].push(i);
     return i;
   }
@@ -4028,7 +4178,7 @@ const LOGIC = {
     }
   },
   scores: {
-    next(h) { const S = h.S; if (S.r >= S.R) return h.startFinal(); if (S.set.cards && Math.random() < 0.6) return h.startCard(); return h.startRound(); }
+    next(h) { const S = h.S; if (S.r >= S.R) return h.startFinal(); if (S.set.cards && Math.random() < (S.set.vibe === 2 ? 0.85 : 0.6)) return h.startCard(); return h.startRound(); }
   },
   card: { next(h) { return h.startRound(); } },
   final: {
@@ -4528,7 +4678,7 @@ GUI.card = {
     const d = ctx.d, c = CARDS[d.c], nm = { a: ctx.name(d.a), b: ctx.name(d.b) };
     const parts = c[2].split(/(\{a\}|\{b\})/).map(t => t === '{a}' ? html`<mark>${nm.a}</mark>` : t === '{b}' ? html`<mark>${nm.b}</mark>` : t);
     return html`<div class="chaos"><div class="chaos-card"><span class="chaos-k disp">${CARD_LABEL[c[1]]}</span><p>${parts}</p>${c[3] ? html`<em>Lasts ${c[3]} rounds</em>` : null}
-      <div class="chaos-who">${(c[2].includes('{a}') ? [d.a] : []).concat(c[2].includes('{b}') ? [d.b] : []).map(id => html`<${Av} key=${id} av=${ctx.av(id)} size=${64}/>`)}</div></div><p class="hint">Chaos card. Do it, then hit Next.</p></div>`;
+      <div class="chaos-who">${(c[2].includes('{a}') ? [d.a] : []).concat(c[2].includes('{b}') ? [d.b] : []).map(id => html`<${Av} key=${id} av=${ctx.av(id)} size=${64}/>`)}</div></div><p class="hint">${c[0] === 2 ? 'Anything involving someone else needs a yes from both of you. Anyone can pass and drink instead.' : 'Chaos card. Do it, then hit Next.'}</p></div>`;
   },
   pad(ctx) { const d = ctx.d, c = CARDS[d.c]; const me = (c[2].includes('{a}') && d.a === ctx.me) || (c[2].includes('{b}') && d.b === ctx.me); return html`${me ? html`<div class="callout disp">That’s you</div>` : null}${this.stage(ctx)}`; }
 };
